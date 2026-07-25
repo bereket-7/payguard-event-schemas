@@ -1,0 +1,1 @@
+{"type":"record","name":"FraudAlert","namespace":"com.payguard.events.fraud","fields":[{"name":"event_id","type":"string"},{"name":"transaction_id","type":"string"},{"name":"merchant_id","type":"string"},{"name":"score","type":"double"},{"name":"decision","type":"string"},{"name":"reasons","type":{"type":"array","items":"string"}},{"name":"occurred_at","type":"string"}]}
