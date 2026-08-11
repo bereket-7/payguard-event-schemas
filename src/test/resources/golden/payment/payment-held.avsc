@@ -1,0 +1,15 @@
+{
+  "type": "record",
+  "name": "PaymentHeld",
+  "namespace": "com.payguard.events.payment",
+  "fields": [
+    { "name": "event_id", "type": "string" },
+    { "name": "transaction_id", "type": "string" },
+    { "name": "merchant_id", "type": "string" },
+    { "name": "amount_minor", "type": "long" },
+    { "name": "currency", "type": "string" },
+    { "name": "fraud_score", "type": "double" },
+    { "name": "fraud_decision", "type": "string" },
+    { "name": "occurred_at", "type": "string" }
+  ]
+}
