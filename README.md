@@ -11,6 +11,7 @@ Each Kafka topic maps to one Schema Registry subject using Confluent's default s
 | `payment.created` | `payment.created-value` | `PaymentCreated` |
 | `payment.completed` | `payment.completed-value` | `PaymentCompleted` |
 | `payment.failed` | `payment.failed-value` | `PaymentFailed` |
+| `payment.held` | `payment.held-value` | `PaymentHeld` |
 | `fraud.alert.high` | `fraud.alert.high-value` | `FraudAlert` |
 | `fraud.alert.medium` | `fraud.alert.medium-value` | `FraudAlert` |
 | `reconciliation.completed` | `reconciliation.completed-value` | `ReconciliationCompleted` |
